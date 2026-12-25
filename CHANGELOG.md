@@ -1,5 +1,47 @@
 # Changelog
 
+## [0.4.0](https://github.com/obarotov/tholos/compare/v0.3.0...v0.4.0) (2026-12-25)
+
+
+### Features
+
+* **cli:** export a table from the command line ([#52](https://github.com/obarotov/tholos/issues/52)) ([7e1a76d](https://github.com/obarotov/tholos/commit/7e1a76d1643cbcb655a71244dfb50569b2af98af))
+* **web:** add json download to run pages ([#45](https://github.com/obarotov/tholos/issues/45)) ([459ac6d](https://github.com/obarotov/tholos/commit/459ac6d92c4f84cdbe85c8ce5d0a303a9478f1a6)), closes [#44](https://github.com/obarotov/tholos/issues/44)
+* **web:** add workspace search page ([#65](https://github.com/obarotov/tholos/issues/65)) ([0944af5](https://github.com/obarotov/tholos/commit/0944af56a8ea21eaddc8286560c5dd8d3b94d34b))
+* **web:** refresh active run pages via SSE ([#93](https://github.com/obarotov/tholos/issues/93)) ([4cd2e96](https://github.com/obarotov/tholos/commit/4cd2e96b545bf8bb3c767de4762702e338d25192))
+* **web:** support CSV imports into existing tables ([#64](https://github.com/obarotov/tholos/issues/64)) ([d7adc87](https://github.com/obarotov/tholos/commit/d7adc8733ec776f089dbed06ac8a54e8a65a4f59))
+
+
+### Bug Fixes
+
+* **board:** keep stopped runs in the done lane ([#77](https://github.com/obarotov/tholos/issues/77)) ([2db69af](https://github.com/obarotov/tholos/commit/2db69af21b8a875b233da59db6a53404c0514976))
+* **cli:** create missing parent folders for --out ([#63](https://github.com/obarotov/tholos/issues/63)) ([d95d803](https://github.com/obarotov/tholos/commit/d95d803c12ce8c1835eea50a5e27ab97cb9a88e3))
+* **cli:** reject out-of-range --port before starting the server ([#25](https://github.com/obarotov/tholos/issues/25)) ([f518638](https://github.com/obarotov/tholos/commit/f51863832b3f0f14687694d39b0a523d155f74ef))
+* **export:** allow non-ASCII table names in CSV/XLSX downloads ([#41](https://github.com/obarotov/tholos/issues/41)) ([bc1123f](https://github.com/obarotov/tholos/commit/bc1123fed653054bdb77985241f8f09e346a9905))
+* **models:** validate temperature before saving ([#33](https://github.com/obarotov/tholos/issues/33)) ([206d7d0](https://github.com/obarotov/tholos/commit/206d7d08a42a6243ab7b65b06333b11c2775eef6))
+* **notes:** show saved bodies in recent versions ([#76](https://github.com/obarotov/tholos/issues/76)) ([66ec6d9](https://github.com/obarotov/tholos/commit/66ec6d922dd4d250ab39817c4bf3dd9c61e80f33))
+* reject schedule intervals over 366 days ([#34](https://github.com/obarotov/tholos/issues/34)) ([3458219](https://github.com/obarotov/tholos/commit/34582195828f196b8b9b0a128056c2eeb0779c9f))
+* **search:** support punctuation in plain terms ([#40](https://github.com/obarotov/tholos/issues/40)) ([fd7d447](https://github.com/obarotov/tholos/commit/fd7d44758cd2ec51c0fdb7100a9281478961e971))
+* **tables:** reject stale row deletions ([#85](https://github.com/obarotov/tholos/issues/85)) ([fcf5613](https://github.com/obarotov/tholos/commit/fcf5613f620b1c01cdbb8f66aa9dfea1f782f6bb))
+* **web:** align and style CSV upload controls ([#66](https://github.com/obarotov/tholos/issues/66)) ([03d5ec8](https://github.com/obarotov/tholos/commit/03d5ec8a80bac9591db8b4d3098431e4dd59ecfe))
+* **web:** name the memory in each delete button ([#86](https://github.com/obarotov/tholos/issues/86)) ([6a3d55e](https://github.com/obarotov/tholos/commit/6a3d55e69a55fa5a43a006f35c89995f16aa3c89))
+* **web:** preserve literal markdown in inline code spans ([#74](https://github.com/obarotov/tholos/issues/74)) ([928dc35](https://github.com/obarotov/tholos/commit/928dc350f19f67e26d1bd37281a6697fc4671a97))
+* **web:** refresh the note preview after saving ([#73](https://github.com/obarotov/tholos/issues/73)) ([72ce25b](https://github.com/obarotov/tholos/commit/72ce25b91e5305c169426010c8115bda11c17645))
+* **workspace:** prevent stopping completed runs ([#92](https://github.com/obarotov/tholos/issues/92)) ([2136ad3](https://github.com/obarotov/tholos/commit/2136ad3dbad5911ee5825c28a3f43652de56a0c8))
+* **workspace:** reject blank schedule prompts ([#35](https://github.com/obarotov/tholos/issues/35)) ([a09081c](https://github.com/obarotov/tholos/commit/a09081cbeb484354ce456d9d47043215ed0d024d)), closes [#32](https://github.com/obarotov/tholos/issues/32)
+* **workspace:** reject blank task titles ([#39](https://github.com/obarotov/tholos/issues/39)) ([7aaf234](https://github.com/obarotov/tholos/commit/7aaf234fe73008fc7432a26d7e9987e831e32ac3))
+
+
+### Documentation
+
+* **contributing:** explain how to claim an issue ([#42](https://github.com/obarotov/tholos/issues/42)) ([11be51e](https://github.com/obarotov/tholos/commit/11be51ecac7480827e6ecea7b7f7cf90566dd67f))
+* **contributing:** welcome big pull requests ([d5f4de0](https://github.com/obarotov/tholos/commit/d5f4de0e703e8f2740597839344970c4cc95863f))
+* **readme:** add a live downloads badge from the reach-totals feed ([#49](https://github.com/obarotov/tholos/issues/49)) ([6a42450](https://github.com/obarotov/tholos/commit/6a42450666f56856427c153a4e64cae2227c68e2))
+* **readme:** add sponsorship section ([e1f3833](https://github.com/obarotov/tholos/commit/e1f3833ed1a5d30798cdd45273e5ef3b15ddf9e7))
+* **readme:** break downloads down by platform ([#51](https://github.com/obarotov/tholos/issues/51)) ([c53fe5a](https://github.com/obarotov/tholos/commit/c53fe5a35b88cc8112fafa70adc88120307f15fc))
+* **readme:** shorten sponsorship note ([4799a8a](https://github.com/obarotov/tholos/commit/4799a8a2cc87d76a3fef4a186917c7ede381a812))
+* **readme:** use sharp media ([5698512](https://github.com/obarotov/tholos/commit/56985128efec3d2b0f38d3f1f516b351d291bd78))
+
 ## [0.3.0](https://github.com/mertkayacs/tholos/compare/v0.2.0...v0.3.0) (2026-12-19)
 
 
